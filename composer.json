@@ -1,6 +1,6 @@
 {
-    "name": "jorisleermakers/date",
-    "description": "A date library to help you work with dates in different languages - fork of jenssegers/date for Carbon 3.0",
+    "name": "jenssegers/date",
+    "description": "A date library to help you work with dates in different languages",
     "keywords": ["laravel", "date", "time", "datetime", "i18n", "translation", "carbon"],
     "homepage": "https://github.com/jenssegers/date",
     "license" : "MIT",
